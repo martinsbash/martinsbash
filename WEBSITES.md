@@ -2,17 +2,17 @@
 
 Through Afro Creative Group, I design and build websites for small businesses. The focus is service businesses that don't have a working web presence, or have one that's outdated and costing them customers.
 
-**What I build:**
-
-- **Websites that win clients:** multi-page business sites and redesigns that turn visitors into bookings
-- **Booking and payments:** online booking, payment gateways and online stores built right into the site
-- **Automation:** emails, confirmations and invoices that send themselves, plus client portals and custom web apps
-- **Getting found:** local SEO, Google Search Console and AI search visibility
-- **Brand and launch:** portfolio sites, brand identity, custom domains and hosting, handled from start to finish
-
 **Stack on client projects:** React, TypeScript, Tailwind, Lovable, Supabase and Netlify.
 
-## Featured websites
+**What I build:**
+
+- **Websites & Web Design:** Professional, multi-page business websites and redesigns that turn visitors into customers.
+- **Booking & E-commerce:** Online booking systems, payment integrations and online stores that make it easy for customers to book, buy and pay.
+- **Automation & Web Apps:** Automated workflows, email notifications, invoices, client portals and custom web applications that simplify business operations.
+- **SEO & Online Visibility:** Local SEO, Google Search Console and AI search optimization to help businesses get discovered by the right people.
+- **Branding & Digital Setup:** Brand identity, portfolio websites, custom domains and hosting to give businesses a professional online presence from the ground up.
+
+## Selected work
 
 Click any site to open it.
 
@@ -44,7 +44,9 @@ Click any site to open it.
 
 ---
 
-## Work with me
+## Let's work together
+
+Have a project in mind? Get in touch.
 
 - [martinsbash@gmail.com](mailto:martinsbash@gmail.com)
 - [Full GitHub profile](https://github.com/martinsbash)

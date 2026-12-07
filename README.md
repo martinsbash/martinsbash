@@ -22,19 +22,19 @@ Active work lives in [`claude-skills`](https://github.com/martinsbash/claude-ski
 
 Through Afro Creative Group, I design and build websites for small businesses. The focus is service businesses that don't have a working web presence, or have one that's outdated and costing them customers.
 
-**What I build:**
-
-- **Websites that win clients:** multi-page business sites and redesigns that turn visitors into bookings
-- **Booking and payments:** online booking, payment gateways and online stores built right into the site
-- **Automation:** emails, confirmations and invoices that send themselves, plus client portals and custom web apps
-- **Getting found:** local SEO, Google Search Console and AI search visibility
-- **Brand and launch:** portfolio sites, brand identity, custom domains and hosting, handled from start to finish
-
 **Stack on client projects:** React, TypeScript, Tailwind, Lovable, Supabase and Netlify.
 
 The `b2b-lead-gen-system` repo powers the outreach side: it automatically finds and qualifies businesses that need this work, so the pipeline runs without spending 3 hours on manual research before every call.
 
-**Featured websites:**
+**What I build:**
+
+- **Websites & Web Design:** Professional, multi-page business websites and redesigns that turn visitors into customers.
+- **Booking & E-commerce:** Online booking systems, payment integrations and online stores that make it easy for customers to book, buy and pay.
+- **Automation & Web Apps:** Automated workflows, email notifications, invoices, client portals and custom web applications that simplify business operations.
+- **SEO & Online Visibility:** Local SEO, Google Search Console and AI search optimization to help businesses get discovered by the right people.
+- **Branding & Digital Setup:** Brand identity, portfolio websites, custom domains and hosting to give businesses a professional online presence from the ground up.
+
+**Selected work:**
 
 | Site | About |
 |------|----------|
@@ -47,6 +47,8 @@ The `b2b-lead-gen-system` repo powers the outreach side: it automatically finds 
 | [Jaiye With Timi](https://jaiyewithtimi.com) | Wedding and event content creator with automated email replies, booking confirmations, invoicing and payments through a HoneyBook client portal, plus SEO landing pages, a review collection page and Google Search Console |
 | [Hwy 7 & 50 Automotive](https://hwy7-50.lovable.app) | Auto repair and tire shop with tire and fleet service pages, Google Maps, auto repair schema, a sitemap and AI search visibility |
 | [Total Health & Sports](https://totalhealthsp.lovable.app/) | Physiotherapy and sports performance clinic with Jane online booking, a multi-location page and Medimap reviews |
+
+**Let's work together:** [martinsbash@gmail.com](mailto:martinsbash@gmail.com)
 
 <!-- Hidden for now. Remove these comment markers to show it again.
 **More sites I've built:**
