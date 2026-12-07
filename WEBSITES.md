@@ -19,15 +19,15 @@ Click any site to open it.
 
 | Site | About |
 |------|----------|
-| [BBDK by Basola](https://bbdk.work) | Creative director's portfolio of brand identity, packaging and campaign work |
-| [Muscle Masters Therapy](https://musclemasterstherapy.ca) | Massage therapy clinic offering sports, deep tissue and cupping treatments |
-| [Lightspeed Energy](https://lightspeedenergy.lovable.app) | Renewable energy company helping industries reach net zero |
-| [Maya Retreat](https://mayaretreat.lovable.app/) | Salon and spa for hair, facials and massage treatments |
-| [Elegant Wedding & Event Decor](https://elegantweddinged.lovable.app/) | Luxury wedding and event decor |
-| [Carolyn's Beauty](https://carolynsbeauty.lovable.app) | Family-owned hair salon and beauty supply store for all hair textures |
-| [Jaiye With Timi](https://jaiyewithtimi.com) | Wedding and event content creator capturing life's biggest moments |
-| [Hwy 7 & 50 Automotive](https://hwy7-50.lovable.app) | Auto repair and tire shop built on honest repairs and fair prices |
-| [Total Health & Sports](https://totalhealthsp.lovable.app/) | Physiotherapy and sports performance clinic |
+| [BBDK by Basola](https://bbdk.work) | Portfolio only existed as an Adobe XD prototype, so I turned it into a live website |
+| [Muscle Masters Therapy](https://musclemasterstherapy.ca) | New massage therapist with no website, while local competitors had sites with online booking |
+| [Lightspeed Energy](https://lightspeedenergy.lovable.app) | Needed its existing company website rebuilt |
+| [Maya Retreat](https://mayaretreat.lovable.app/) | Had no website at all, only a booking page on Fresha |
+| [Elegant Wedding & Event Decor](https://elegantweddinged.lovable.app/) | Had no website, so couples could only reach them by phone or WhatsApp |
+| [Carolyn's Beauty](https://carolynsbeauty.lovable.app) | Needed its existing salon website rebuilt |
+| [Jaiye With Timi](https://jaiyewithtimi.com) | Solo wedding content creator who needed a place to show her work and take bookings |
+| [Hwy 7 & 50 Automotive](https://hwy7-50.lovable.app) | Had no website or social media, while nearby competitors had both |
+| [Total Health & Sports](https://totalhealthsp.lovable.app/) | Their old website kept timing out and needed a full rebuild |
 
 <!-- Hidden for now. Remove these comment markers to show it again.
 ## More sites I've built
