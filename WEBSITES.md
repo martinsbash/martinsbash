@@ -37,16 +37,13 @@ Click any site to open it.
 | [Batth Accounting](https://batthaccounting.lovable.app) | Tax and accounting, Brampton |
 | [Dream Catcher Decor](https://dreamcatcherdecor.lovable.app) | Wedding and event decor, Mississauga |
 | [Crystal Event Decor](https://crystaleventdecor.lovable.app/) | Event decoration, Toronto |
-| [Demilade Abiru](https://demiladeabiru.lovable.app) | Designer portfolio |
 | [Brooklin Physio](https://brooklinphysio.lovable.app) | Physiotherapy |
 | [Numiva Accounting](https://numivaacounting.lovable.app) | Accounting, Durham Region |
 | [Tooth Haven Dental](https://toothhaven-ca.lovable.app) | Dental clinic, Mississauga |
-| [Afro Creative Group](https://afrocreativegroup.lovable.app) | Creative agency (my own) |
 
 ---
 
 ## Work with me
 
 - [martinsbash@gmail.com](mailto:martinsbash@gmail.com)
-- [Afro Creative Group](https://afrocreativegroup.lovable.app)
 - [Full GitHub profile](https://github.com/martinsbash)

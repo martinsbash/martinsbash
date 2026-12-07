@@ -57,11 +57,9 @@ The `b2b-lead-gen-system` repo powers the outreach side: it automatically finds 
 | [Batth Accounting](https://batthaccounting.lovable.app) | Tax and accounting, Brampton |
 | [Dream Catcher Decor](https://dreamcatcherdecor.lovable.app) | Wedding and event decor, Mississauga |
 | [Crystal Event Decor](https://crystaleventdecor.lovable.app/) | Event decoration, Toronto |
-| [Demilade Abiru](https://demiladeabiru.lovable.app) | Designer portfolio |
 | [Brooklin Physio](https://brooklinphysio.lovable.app) | Physiotherapy |
 | [Numiva Accounting](https://numivaacounting.lovable.app) | Accounting, Durham Region |
 | [Tooth Haven Dental](https://toothhaven-ca.lovable.app) | Dental clinic, Mississauga |
-| [Afro Creative Group](https://afrocreativegroup.lovable.app) | Creative agency (my own) |
 
 ---
 
@@ -112,6 +110,5 @@ Python for backends and scripting. JavaScript and React for client projects. Cla
 
 - [martinsbash@gmail.com](mailto:martinsbash@gmail.com)
 - [Medium](https://medium.com/@martinsbash)
-- [Afro Creative Group](https://afrocreativegroup.lovable.app)
 
 I'm open to collaborations on AI agent work, fellowships, AI training, freelance engagements, and conversations with people working on similar problems.
