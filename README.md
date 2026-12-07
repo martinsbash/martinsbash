@@ -49,6 +49,7 @@ The `b2b-lead-gen-system` repo powers the outreach side: it automatically finds 
 | [Hwy 7 & 50 Automotive](https://hwy7-50.lovable.app) | Auto repair and tires, Woodbridge |
 | [Total Health & Sports](https://totalhealthsp.lovable.app/) | Health and fitness |
 
+<!-- Hidden for now. Remove these comment markers to show it again.
 **More sites I've built:**
 
 | Site | Industry |
@@ -60,6 +61,7 @@ The `b2b-lead-gen-system` repo powers the outreach side: it automatically finds 
 | [Brooklin Physio](https://brooklinphysio.lovable.app) | Physiotherapy |
 | [Numiva Accounting](https://numivaacounting.lovable.app) | Accounting, Durham Region |
 | [Tooth Haven Dental](https://toothhaven-ca.lovable.app) | Dental clinic, Mississauga |
+-->
 
 ---
 
