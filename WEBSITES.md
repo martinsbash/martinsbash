@@ -4,11 +4,11 @@ Through Afro Creative Group, I design and build websites for small businesses. T
 
 **What I build:**
 
-- Multi-page business websites and redesigns
-- Online booking, payment gateways, e-commerce and online stores
-- Automated emails, invoicing, client portals and custom web apps
-- Local SEO, Google Search Console and AI search visibility
-- Portfolio sites, brand identity, custom domains and hosting
+- **Websites that win clients:** multi-page business sites and redesigns, built to turn visitors into bookings
+- **Booking and payments:** online booking, payment gateways and online stores, so customers can book and pay in one place
+- **Automation:** emails, confirmations and invoices that send themselves, plus client portals and custom web apps
+- **Getting found:** local SEO, Google Search Console and AI search visibility, so businesses show up when people search
+- **Brand and launch:** portfolio sites, brand identity, custom domains and hosting, handled from start to finish
 
 **Stack on client projects:** React, TypeScript, Tailwind, Lovable, Supabase and Netlify.
 
