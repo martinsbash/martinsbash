@@ -39,8 +39,11 @@ The `b2b-lead-gen-system` repo powers the outreach side: it automatically finds 
 |------|----------|
 | [BBDK by Basola](https://bbdk.work) | Creative director portfolio, brand and digital design |
 | [Jaiye With Timi](https://jaiyewithtimi.com) | Content creator, weddings and events |
+| [Muscle Masters Therapy](https://musclemasterstherapy.ca) | Registered massage therapy, Brampton |
 | [Carolyn's Beauty](https://carolynsbeauty.lovable.app) | Hair salon and beauty supply |
+| [Josceline Drywall](https://jocelinedrywall.lovable.app) | Drywall finishing and construction, Orangeville |
 | [Maya Retreat](https://mayaretreat.lovable.app/) | Wellness retreat |
+| [Hwy 7 & 50 Automotive](https://hwy7-50.lovable.app) | Auto repair and tires, Woodbridge |
 | [Total Health & Sports](https://totalhealthsp.lovable.app/) | Health and fitness |
 | [Elegant Wedding Ed](https://elegantweddinged.lovable.app/) | Wedding and events |
 | [Lightspeed Energy](https://lightspeedenergy.lovable.app) | Energy sector |
