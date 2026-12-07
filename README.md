@@ -37,15 +37,15 @@ The `b2b-lead-gen-system` repo powers the outreach side: it automatically finds 
 
 | Site | Industry |
 |------|----------|
-| [Jaiye With Timi](https://jaiyewithtimi.lovable.app) | Content creator, weddings and events |
-| [Carolyn's Beauty](https://carolynsbeauty.lovable.app) | Hair salon and beauty supply |
+| [BBDK by Basola](https://bbdk.work) | Creative director portfolio, brand and digital design |
+| [Muscle Masters Therapy](https://musclemasterstherapy.ca) | Registered massage therapy, Brampton |
 | [Lightspeed Energy](https://lightspeedenergy.lovable.app) | Energy sector |
 | [Maya Retreat](https://mayaretreat.lovable.app/) | Wellness retreat |
 | [Elegant Wedding Ed](https://elegantweddinged.lovable.app/) | Wedding and events |
+| [Carolyn's Beauty](https://carolynsbeauty.lovable.app) | Hair salon and beauty supply |
+| [Jaiye With Timi](https://jaiyewithtimi.com) | Content creator, weddings and events |
+| [Hwy 7 & 50 Automotive](https://hwy7-50.lovable.app) | Auto repair and tires, Woodbridge |
 | [Total Health & Sports](https://totalhealthsp.lovable.app/) | Health and fitness |
-| [Brooklin Physio](https://brooklinphysio.lovable.app) | Physiotherapy |
-| [Numiva Accounting](https://numivaacounting.lovable.app) | Accounting, Durham Region |
-| [Crystal Event Decor](https://crystaleventdecor.lovable.app/) | Event decoration |
 
 ---
 
