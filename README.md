@@ -18,6 +18,8 @@ Active work lives in [`claude-skills`](https://github.com/martinsbash/claude-ski
 
 ## Website development
 
+**Just here for the websites?** [See all my sites on one page](https://github.com/martinsbash/martinsbash/blob/main/WEBSITES.md).
+
 Through Afro Creative Group, I design and build websites for small businesses. The focus is service businesses that don't have a working web presence, or have one that's outdated and costing them customers.
 
 **What I build:**
