@@ -24,14 +24,20 @@ Through Afro Creative Group, I design and build websites for small businesses. T
 
 **What I build:**
 
-- Landing pages and brand sites for local service businesses
-- Multi-page sites with booking forms, lead capture, and advanced SEO
-- E-commerce and online store setups
-- Custom web apps and client portals
-- Agency and portfolio sites
-- Brand identity packages
+- Business websites for local service companies, from one-page sites to full multi-page builds
+- Redesigns and rebuilds of outdated or broken websites
+- Online booking connected to the tools businesses already use (Jane, Fresha, HoneyBook and more)
+- Payment gateways and online checkout (Stripe, Square, PayPal), plus deposits and invoicing
+- E-commerce and online stores, including Shopify setups
+- Automated emails: inquiry replies, booking confirmations, reminders and invoices
+- Client portals, logins and custom web apps with their own database
+- Lead capture: quote requests, inquiry forms and review collection
+- Local SEO: service and location pages, schema markup, sitemaps, Google Search Console and Google Business Profile
+- AI search visibility, so tools like ChatGPT can read and describe the business accurately
+- Portfolio and agency sites with video, case studies and galleries
+- Custom domains, hosting and launch, plus brand identity packages
 
-**Stack on client projects:** React, JavaScript, Lovable for rapid prototyping.
+**Stack on client projects:** React, TypeScript, Tailwind, Lovable, Supabase and Netlify.
 
 The `b2b-lead-gen-system` repo powers the outreach side: it automatically finds and qualifies businesses that need this work, so the pipeline runs without spending 3 hours on manual research before every call.
 
@@ -43,7 +49,7 @@ The `b2b-lead-gen-system` repo powers the outreach side: it automatically finds 
 | [Muscle Masters Therapy](https://musclemasterstherapy.ca) | Massage therapy clinic with Jane online booking, a direct billing page, 7 SEO service pages, schema markup, Google Search Console and AI search visibility, on a custom domain |
 | [Lightspeed Energy](https://lightspeedenergy.lovable.app) | Renewable energy company site rebuilt with animated scroll storytelling across its industry, technology and services pages |
 | [Maya Retreat](https://mayaretreat.lovable.app/) | Salon and spa's first website, with Fresha online booking, a gift card page and a full treatment menu |
-| [Elegant Wedding & Event Decor](https://elegantweddinged.lovable.app/) | Wedding and event decor company with a portfolio gallery of past events and dedicated service pages |
+| [Elegant Wedding & Event Decor](https://elegantweddinged.lovable.app/) | Wedding and event decor company with a portfolio gallery of past events and a services page |
 | [Carolyn's Beauty](https://carolynsbeauty.lovable.app) | Hair salon and beauty supply store with service, product, team and promotions pages, Google Maps and local SEO schema |
 | [Jaiye With Timi](https://jaiyewithtimi.com) | Wedding and event content creator with automated email replies, booking confirmations, invoicing and payments through a HoneyBook client portal, plus SEO landing pages, a review collection page and Google Search Console |
 | [Hwy 7 & 50 Automotive](https://hwy7-50.lovable.app) | Auto repair and tire shop with tire and fleet service pages, Google Maps, auto repair schema, a sitemap and AI search visibility |
