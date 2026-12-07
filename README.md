@@ -39,15 +39,15 @@ The `b2b-lead-gen-system` repo powers the outreach side: it automatically finds 
 
 | Site | About |
 |------|----------|
-| [BBDK by Basola](https://bbdk.work) | Creative director portfolio, brand and digital design |
-| [Muscle Masters Therapy](https://musclemasterstherapy.ca) | Registered massage therapy, Brampton |
-| [Lightspeed Energy](https://lightspeedenergy.lovable.app) | Energy sector |
-| [Maya Retreat](https://mayaretreat.lovable.app/) | Wellness retreat |
-| [Elegant Wedding Ed](https://elegantweddinged.lovable.app/) | Wedding and events |
-| [Carolyn's Beauty](https://carolynsbeauty.lovable.app) | Hair salon and beauty supply |
-| [Jaiye With Timi](https://jaiyewithtimi.com) | Content creator, weddings and events |
-| [Hwy 7 & 50 Automotive](https://hwy7-50.lovable.app) | Auto repair and tires, Woodbridge |
-| [Total Health & Sports](https://totalhealthsp.lovable.app/) | Health and fitness |
+| [BBDK by Basola](https://bbdk.work) | Portfolio for a creative director and brand designer, Lagos |
+| [Muscle Masters Therapy](https://musclemasterstherapy.ca) | Massage therapy clinic, Brampton |
+| [Lightspeed Energy](https://lightspeedenergy.lovable.app) | Renewable energy company, UK |
+| [Maya Retreat](https://mayaretreat.lovable.app/) | Hair salon and spa, Hamilton |
+| [Elegant Wedding & Event Decor](https://elegantweddinged.lovable.app/) | Wedding and event decor, Brampton |
+| [Carolyn's Beauty](https://carolynsbeauty.lovable.app) | Hair salon and beauty supply store, Oshawa |
+| [Jaiye With Timi](https://jaiyewithtimi.com) | Wedding and event content creator, Maryland and DC |
+| [Hwy 7 & 50 Automotive](https://hwy7-50.lovable.app) | Auto repair and tire shop, Woodbridge |
+| [Total Health & Sports](https://totalhealthsp.lovable.app/) | Physiotherapy and sports performance clinic, Brampton and Mississauga |
 
 <!-- Hidden for now. Remove these comment markers to show it again.
 **More sites I've built:**
@@ -55,11 +55,11 @@ The `b2b-lead-gen-system` repo powers the outreach side: it automatically finds 
 | Site | About |
 |------|----------|
 | [Josceline Drywall](https://jocelinedrywall.lovable.app) | Drywall finishing and construction, Orangeville |
-| [Batth Accounting](https://batthaccounting.lovable.app) | Tax and accounting, Brampton |
+| [Batth Accounting](https://batthaccounting.lovable.app) | Tax and accounting firm, Brampton |
 | [Dream Catcher Decor](https://dreamcatcherdecor.lovable.app) | Wedding and event decor, Mississauga |
-| [Crystal Event Decor](https://crystaleventdecor.lovable.app/) | Event decoration, Toronto |
-| [Brooklin Physio](https://brooklinphysio.lovable.app) | Physiotherapy |
-| [Numiva Accounting](https://numivaacounting.lovable.app) | Accounting, Durham Region |
+| [Crystal Event Decor](https://crystaleventdecor.lovable.app/) | Wedding and event decor, Toronto |
+| [Brooklin Physio](https://brooklinphysio.lovable.app) | Physiotherapy clinic, Brooklin |
+| [Numiva Accounting](https://numivaacounting.lovable.app) | Accounting firm, Durham Region |
 | [Tooth Haven Dental](https://toothhaven-ca.lovable.app) | Dental clinic, Mississauga |
 -->
 
