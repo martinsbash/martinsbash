@@ -25,7 +25,7 @@ Click any site to open it.
 | [Maya Retreat](https://mayaretreat.lovable.app/) | Salon and spa's first website, with Fresha online booking, a gift card page and a full treatment menu |
 | [Elegant Wedding & Event Decor](https://elegantweddinged.lovable.app/) | Wedding and event decor company with a portfolio gallery of past events and dedicated service pages |
 | [Carolyn's Beauty](https://carolynsbeauty.lovable.app) | Hair salon and beauty supply store with service, product, team and promotions pages, Google Maps and local SEO schema |
-| [Jaiye With Timi](https://jaiyewithtimi.com) | Wedding and event content creator with automated invoicing and payments through a HoneyBook client portal, SEO landing pages, a review collection page and Google Search Console |
+| [Jaiye With Timi](https://jaiyewithtimi.com) | Wedding and event content creator with automated email replies, booking confirmations, invoicing and payments through a HoneyBook client portal, plus SEO landing pages, a review collection page and Google Search Console |
 | [Hwy 7 & 50 Automotive](https://hwy7-50.lovable.app) | Auto repair and tire shop with tire and fleet service pages, Google Maps, auto repair schema, a sitemap and AI search visibility |
 | [Total Health & Sports](https://totalhealthsp.lovable.app/) | Physiotherapy and sports performance clinic with Jane online booking, a multi-location page and Medimap reviews |
 
