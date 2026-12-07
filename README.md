@@ -18,6 +18,8 @@ Active work lives in [`claude-skills`](https://github.com/martinsbash/claude-ski
 
 ## Website development
 
+**Just here for the websites?** [See all my sites on one page](https://github.com/martinsbash/martinsbash/blob/main/WEBSITES.md).
+
 Through Afro Creative Group, I design and build websites for small businesses. The focus is service businesses that don't have a working web presence, or have one that's outdated and costing them customers.
 
 **What I build:**
@@ -46,6 +48,20 @@ The `b2b-lead-gen-system` repo powers the outreach side: it automatically finds 
 | [Jaiye With Timi](https://jaiyewithtimi.com) | Content creator, weddings and events |
 | [Hwy 7 & 50 Automotive](https://hwy7-50.lovable.app) | Auto repair and tires, Woodbridge |
 | [Total Health & Sports](https://totalhealthsp.lovable.app/) | Health and fitness |
+
+**More sites I've built:**
+
+| Site | Industry |
+|------|----------|
+| [Josceline Drywall](https://jocelinedrywall.lovable.app) | Drywall finishing and construction, Orangeville |
+| [Batth Accounting](https://batthaccounting.lovable.app) | Tax and accounting, Brampton |
+| [Dream Catcher Decor](https://dreamcatcherdecor.lovable.app) | Wedding and event decor, Mississauga |
+| [Crystal Event Decor](https://crystaleventdecor.lovable.app/) | Event decoration, Toronto |
+| [Demilade Abiru](https://demiladeabiru.lovable.app) | Designer portfolio |
+| [Brooklin Physio](https://brooklinphysio.lovable.app) | Physiotherapy |
+| [Numiva Accounting](https://numivaacounting.lovable.app) | Accounting, Durham Region |
+| [Tooth Haven Dental](https://toothhaven-ca.lovable.app) | Dental clinic, Mississauga |
+| [Afro Creative Group](https://afrocreativegroup.lovable.app) | Creative agency (my own) |
 
 ---
 
