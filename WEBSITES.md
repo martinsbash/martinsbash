@@ -13,7 +13,7 @@ Through Afro Creative Group, I design and build websites for small businesses. T
 
 **Stack on client projects:** React, JavaScript, Lovable for rapid prototyping.
 
-## Client & Demo sites
+## Featured websites
 
 Click any site to open it.
 
