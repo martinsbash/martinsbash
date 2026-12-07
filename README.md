@@ -39,7 +39,7 @@ The `b2b-lead-gen-system` repo powers the outreach side: it automatically finds 
 
 | Site | About |
 |------|----------|
-| [BBDK by Basola](https://bbdk.work) | Creative director's portfolio showcasing brand identity, packaging and campaign work |
+| [BBDK by Basola](https://bbdk.work) | Creative director's portfolio with video intros, case study pages, a career timeline and client reviews |
 | [Muscle Masters Therapy](https://musclemasterstherapy.ca) | Massage therapy clinic with online booking, direct billing info and Google reviews |
 | [Lightspeed Energy](https://lightspeedenergy.lovable.app) | Renewable energy and decarbonization company, with services by industry |
 | [Maya Retreat](https://mayaretreat.lovable.app/) | Salon and spa with a full treatment menu, gift cards and online booking |
