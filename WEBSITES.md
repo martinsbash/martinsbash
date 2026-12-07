@@ -19,28 +19,28 @@ Click any site to open it.
 
 | Site | About |
 |------|----------|
-| [BBDK by Basola](https://bbdk.work) | Portfolio for a creative director and brand designer, Lagos |
-| [Muscle Masters Therapy](https://musclemasterstherapy.ca) | Massage therapy clinic, Brampton |
-| [Lightspeed Energy](https://lightspeedenergy.lovable.app) | Renewable energy company, UK |
-| [Maya Retreat](https://mayaretreat.lovable.app/) | Hair salon and spa, Hamilton |
-| [Elegant Wedding & Event Decor](https://elegantweddinged.lovable.app/) | Wedding and event decor, Brampton |
-| [Carolyn's Beauty](https://carolynsbeauty.lovable.app) | Hair salon and beauty supply store, Oshawa |
-| [Jaiye With Timi](https://jaiyewithtimi.com) | Wedding and event content creator, Maryland and DC |
-| [Hwy 7 & 50 Automotive](https://hwy7-50.lovable.app) | Auto repair and tire shop, Woodbridge |
-| [Total Health & Sports](https://totalhealthsp.lovable.app/) | Physiotherapy and sports performance clinic, Brampton and Mississauga |
+| [BBDK by Basola](https://bbdk.work) | Creative director's portfolio with a project showcase, resume and project brief form |
+| [Muscle Masters Therapy](https://musclemasterstherapy.ca) | Massage therapy clinic with online booking, direct billing info and Google reviews |
+| [Lightspeed Energy](https://lightspeedenergy.lovable.app) | Renewable energy and decarbonization company, with services by industry |
+| [Maya Retreat](https://mayaretreat.lovable.app/) | Salon and spa with a full treatment menu, gift cards and online booking |
+| [Elegant Wedding & Event Decor](https://elegantweddinged.lovable.app/) | Wedding and event decor company with a portfolio of past events |
+| [Carolyn's Beauty](https://carolynsbeauty.lovable.app) | Hair salon and beauty supply store with services, products and appointment booking |
+| [Jaiye With Timi](https://jaiyewithtimi.com) | Wedding and event content creator with a portfolio, packages and booking inquiries |
+| [Hwy 7 & 50 Automotive](https://hwy7-50.lovable.app) | Auto repair and tire shop with services, fleet work and appointment booking |
+| [Total Health & Sports](https://totalhealthsp.lovable.app/) | Physiotherapy and sports performance clinic with multiple locations and online booking |
 
 <!-- Hidden for now. Remove these comment markers to show it again.
 ## More sites I've built
 
 | Site | About |
 |------|----------|
-| [Josceline Drywall](https://jocelinedrywall.lovable.app) | Drywall finishing and construction, Orangeville |
-| [Batth Accounting](https://batthaccounting.lovable.app) | Tax and accounting firm, Brampton |
-| [Dream Catcher Decor](https://dreamcatcherdecor.lovable.app) | Wedding and event decor, Mississauga |
-| [Crystal Event Decor](https://crystaleventdecor.lovable.app/) | Wedding and event decor, Toronto |
-| [Brooklin Physio](https://brooklinphysio.lovable.app) | Physiotherapy clinic, Brooklin |
-| [Numiva Accounting](https://numivaacounting.lovable.app) | Accounting firm, Durham Region |
-| [Tooth Haven Dental](https://toothhaven-ca.lovable.app) | Dental clinic, Mississauga |
+| [Josceline Drywall](https://jocelinedrywall.lovable.app) | Drywall finishing contractor with a project gallery and free estimate requests |
+| [Batth Accounting](https://batthaccounting.lovable.app) | Tax and accounting firm with service pages and free consultation booking |
+| [Dream Catcher Decor](https://dreamcatcherdecor.lovable.app) | Wedding and event decor company with a portfolio of past events |
+| [Crystal Event Decor](https://crystaleventdecor.lovable.app/) | Luxury wedding and event decor with a portfolio and event booking |
+| [Brooklin Physio](https://brooklinphysio.lovable.app) | Physiotherapy clinic with team profiles, services and appointment booking |
+| [Numiva Accounting](https://numivaacounting.lovable.app) | Accounting firm with service pages and consultation booking |
+| [Tooth Haven Dental](https://toothhaven-ca.lovable.app) | Dental clinic with services and appointment booking |
 -->
 
 ---
