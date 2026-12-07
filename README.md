@@ -47,6 +47,19 @@ The `b2b-lead-gen-system` repo powers the outreach side: it automatically finds 
 | [Hwy 7 & 50 Automotive](https://hwy7-50.lovable.app) | Auto repair and tires, Woodbridge |
 | [Total Health & Sports](https://totalhealthsp.lovable.app/) | Health and fitness |
 
+**More sites I've built:**
+
+| Site | Industry |
+|------|----------|
+| [Josceline Drywall](https://jocelinedrywall.lovable.app) | Drywall finishing and construction, Orangeville |
+| [Batth Accounting](https://batthaccounting.lovable.app) | Tax and accounting, Brampton |
+| [Dream Catcher Decor](https://dreamcatcherdecor.lovable.app) | Wedding and event decor, Mississauga |
+| [Crystal Event Decor](https://crystaleventdecor.lovable.app/) | Event decoration, Toronto |
+| [Demilade Abiru](https://demiladeabiru.lovable.app) | Designer portfolio |
+| [Brooklin Physio](https://brooklinphysio.lovable.app) | Physiotherapy |
+| [Numiva Accounting](https://numivaacounting.lovable.app) | Accounting, Durham Region |
+| [Afro Creative Group](https://afrocreativegroup.lovable.app) | Creative agency (my own) |
+
 ---
 
 ## How I think about AI systems
