@@ -19,28 +19,28 @@ Click any site to open it.
 
 | Site | About |
 |------|----------|
-| [BBDK by Basola](https://bbdk.work) | Portfolio only existed as an Adobe XD prototype, so I turned it into a live website |
-| [Muscle Masters Therapy](https://musclemasterstherapy.ca) | New massage therapist with no website, while local competitors had sites with online booking |
-| [Lightspeed Energy](https://lightspeedenergy.lovable.app) | Needed its existing company website rebuilt |
-| [Maya Retreat](https://mayaretreat.lovable.app/) | Had no website at all, only a booking page on Fresha |
-| [Elegant Wedding & Event Decor](https://elegantweddinged.lovable.app/) | Had no website, so couples could only reach them by phone or WhatsApp |
-| [Carolyn's Beauty](https://carolynsbeauty.lovable.app) | Needed its existing salon website rebuilt |
-| [Jaiye With Timi](https://jaiyewithtimi.com) | Solo wedding content creator who needed a place to show her work and take bookings |
-| [Hwy 7 & 50 Automotive](https://hwy7-50.lovable.app) | Had no website or social media, while nearby competitors had both |
-| [Total Health & Sports](https://totalhealthsp.lovable.app/) | Their old website kept timing out and needed a full rebuild |
+| [BBDK by Basola](https://bbdk.work) | Creative director's portfolio showcasing brand identity, packaging and campaign work |
+| [Muscle Masters Therapy](https://musclemasterstherapy.ca) | Massage therapy clinic with online booking, direct billing info and Google reviews |
+| [Lightspeed Energy](https://lightspeedenergy.lovable.app) | Renewable energy and decarbonization company, with services by industry |
+| [Maya Retreat](https://mayaretreat.lovable.app/) | Salon and spa with a full treatment menu, gift cards and online booking |
+| [Elegant Wedding & Event Decor](https://elegantweddinged.lovable.app/) | Wedding and event decor company with a portfolio of past events |
+| [Carolyn's Beauty](https://carolynsbeauty.lovable.app) | Hair salon and beauty supply store with services, products and appointment booking |
+| [Jaiye With Timi](https://jaiyewithtimi.com) | Wedding and event content creator with a portfolio, packages and booking inquiries |
+| [Hwy 7 & 50 Automotive](https://hwy7-50.lovable.app) | Auto repair and tire shop with services, fleet work and appointment booking |
+| [Total Health & Sports](https://totalhealthsp.lovable.app/) | Physiotherapy and sports performance clinic with multiple locations and online booking |
 
 <!-- Hidden for now. Remove these comment markers to show it again.
 ## More sites I've built
 
 | Site | About |
 |------|----------|
-| [Josceline Drywall](https://jocelinedrywall.lovable.app) | Red Seal drywall finishing for homes and businesses |
-| [Batth Accounting](https://batthaccounting.lovable.app) | Tax filing for individuals, self-employed workers and businesses |
-| [Dream Catcher Decor](https://dreamcatcherdecor.lovable.app) | Romantic wedding and event decor |
-| [Crystal Event Decor](https://crystaleventdecor.lovable.app/) | Luxury wedding and event decor with custom backdrops and florals |
-| [Brooklin Physio](https://brooklinphysio.lovable.app) | Physiotherapy and rehabilitation clinic |
-| [Numiva Accounting](https://numivaacounting.lovable.app) | Accounting, bookkeeping and tax services |
-| [Tooth Haven Dental](https://toothhaven-ca.lovable.app) | Dental clinic focused on gentle care |
+| [Josceline Drywall](https://jocelinedrywall.lovable.app) | Drywall finishing contractor with a project gallery and free estimate requests |
+| [Batth Accounting](https://batthaccounting.lovable.app) | Tax and accounting firm with service pages and free consultation booking |
+| [Dream Catcher Decor](https://dreamcatcherdecor.lovable.app) | Wedding and event decor company with a portfolio of past events |
+| [Crystal Event Decor](https://crystaleventdecor.lovable.app/) | Luxury wedding and event decor with a portfolio and event booking |
+| [Brooklin Physio](https://brooklinphysio.lovable.app) | Physiotherapy clinic with team profiles, services and appointment booking |
+| [Numiva Accounting](https://numivaacounting.lovable.app) | Accounting firm with service pages and consultation booking |
+| [Tooth Haven Dental](https://toothhaven-ca.lovable.app) | Dental clinic with services and appointment booking |
 -->
 
 ---
