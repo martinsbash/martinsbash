@@ -17,7 +17,7 @@ Through Afro Creative Group, I design and build websites for small businesses. T
 
 Click any site to open it.
 
-| Site | Industry |
+| Site | About |
 |------|----------|
 | [BBDK by Basola](https://bbdk.work) | Creative director portfolio, brand and digital design |
 | [Muscle Masters Therapy](https://musclemasterstherapy.ca) | Registered massage therapy, Brampton |
@@ -32,7 +32,7 @@ Click any site to open it.
 <!-- Hidden for now. Remove these comment markers to show it again.
 ## More sites I've built
 
-| Site | Industry |
+| Site | About |
 |------|----------|
 | [Josceline Drywall](https://jocelinedrywall.lovable.app) | Drywall finishing and construction, Orangeville |
 | [Batth Accounting](https://batthaccounting.lovable.app) | Tax and accounting, Brampton |
