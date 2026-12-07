@@ -4,7 +4,7 @@ Through Afro Creative Group, I design and build websites for small businesses. T
 
 **What I build:**
 
-- Business websites, from one-page sites to full multi-page builds and redesigns
+- Multi-page business websites and redesigns
 - Online booking, payment gateways, e-commerce and online stores
 - Automated emails, invoicing, client portals and custom web apps
 - Local SEO, Google Search Console and AI search visibility
