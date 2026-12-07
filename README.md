@@ -39,28 +39,28 @@ The `b2b-lead-gen-system` repo powers the outreach side: it automatically finds 
 
 | Site | About |
 |------|----------|
-| [BBDK by Basola](https://bbdk.work) | Creative director's portfolio with a project showcase, resume and project brief form |
-| [Muscle Masters Therapy](https://musclemasterstherapy.ca) | Massage therapy clinic with online booking, direct billing info and Google reviews |
-| [Lightspeed Energy](https://lightspeedenergy.lovable.app) | Renewable energy and decarbonization company, with services by industry |
-| [Maya Retreat](https://mayaretreat.lovable.app/) | Salon and spa with a full treatment menu, gift cards and online booking |
-| [Elegant Wedding & Event Decor](https://elegantweddinged.lovable.app/) | Wedding and event decor company with a portfolio of past events |
-| [Carolyn's Beauty](https://carolynsbeauty.lovable.app) | Hair salon and beauty supply store with services, products and appointment booking |
-| [Jaiye With Timi](https://jaiyewithtimi.com) | Wedding and event content creator with a portfolio, packages and booking inquiries |
-| [Hwy 7 & 50 Automotive](https://hwy7-50.lovable.app) | Auto repair and tire shop with services, fleet work and appointment booking |
-| [Total Health & Sports](https://totalhealthsp.lovable.app/) | Physiotherapy and sports performance clinic with multiple locations and online booking |
+| [BBDK by Basola](https://bbdk.work) | Creative director's portfolio of brand identity, packaging and campaign work |
+| [Muscle Masters Therapy](https://musclemasterstherapy.ca) | Massage therapy clinic offering sports, deep tissue and cupping treatments |
+| [Lightspeed Energy](https://lightspeedenergy.lovable.app) | Renewable energy company helping industries reach net zero |
+| [Maya Retreat](https://mayaretreat.lovable.app/) | Salon and spa for hair, facials and massage treatments |
+| [Elegant Wedding & Event Decor](https://elegantweddinged.lovable.app/) | Luxury wedding and event decor |
+| [Carolyn's Beauty](https://carolynsbeauty.lovable.app) | Family-owned hair salon and beauty supply store for all hair textures |
+| [Jaiye With Timi](https://jaiyewithtimi.com) | Wedding and event content creator capturing life's biggest moments |
+| [Hwy 7 & 50 Automotive](https://hwy7-50.lovable.app) | Auto repair and tire shop built on honest repairs and fair prices |
+| [Total Health & Sports](https://totalhealthsp.lovable.app/) | Physiotherapy and sports performance clinic |
 
 <!-- Hidden for now. Remove these comment markers to show it again.
 **More sites I've built:**
 
 | Site | About |
 |------|----------|
-| [Josceline Drywall](https://jocelinedrywall.lovable.app) | Drywall finishing contractor with a project gallery and free estimate requests |
-| [Batth Accounting](https://batthaccounting.lovable.app) | Tax and accounting firm with service pages and free consultation booking |
-| [Dream Catcher Decor](https://dreamcatcherdecor.lovable.app) | Wedding and event decor company with a portfolio of past events |
-| [Crystal Event Decor](https://crystaleventdecor.lovable.app/) | Luxury wedding and event decor with a portfolio and event booking |
-| [Brooklin Physio](https://brooklinphysio.lovable.app) | Physiotherapy clinic with team profiles, services and appointment booking |
-| [Numiva Accounting](https://numivaacounting.lovable.app) | Accounting firm with service pages and consultation booking |
-| [Tooth Haven Dental](https://toothhaven-ca.lovable.app) | Dental clinic with services and appointment booking |
+| [Josceline Drywall](https://jocelinedrywall.lovable.app) | Red Seal drywall finishing for homes and businesses |
+| [Batth Accounting](https://batthaccounting.lovable.app) | Tax filing for individuals, self-employed workers and businesses |
+| [Dream Catcher Decor](https://dreamcatcherdecor.lovable.app) | Romantic wedding and event decor |
+| [Crystal Event Decor](https://crystaleventdecor.lovable.app/) | Luxury wedding and event decor with custom backdrops and florals |
+| [Brooklin Physio](https://brooklinphysio.lovable.app) | Physiotherapy and rehabilitation clinic |
+| [Numiva Accounting](https://numivaacounting.lovable.app) | Accounting, bookkeeping and tax services |
+| [Tooth Haven Dental](https://toothhaven-ca.lovable.app) | Dental clinic focused on gentle care |
 -->
 
 ---
