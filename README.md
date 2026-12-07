@@ -60,6 +60,7 @@ The `b2b-lead-gen-system` repo powers the outreach side: it automatically finds 
 | [Demilade Abiru](https://demiladeabiru.lovable.app) | Designer portfolio |
 | [Brooklin Physio](https://brooklinphysio.lovable.app) | Physiotherapy |
 | [Numiva Accounting](https://numivaacounting.lovable.app) | Accounting, Durham Region |
+| [Tooth Haven Dental](https://toothhaven-ca.lovable.app) | Dental clinic, Mississauga |
 | [Afro Creative Group](https://afrocreativegroup.lovable.app) | Creative agency (my own) |
 
 ---
